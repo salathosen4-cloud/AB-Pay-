@@ -1,0 +1,8 @@
+{
+  "name": "AB",
+  "description": "AB digital mobile wallet for instant AB-to-AB Send Money and Cash Out with zero fees and a dedicated Admin Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
